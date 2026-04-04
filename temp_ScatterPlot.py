@@ -1,0 +1,5 @@
+plt.scatter(df['sepal.length'], df['petal.length'])
+plt.xlabel("Sepal length")
+plt.ylabel("Petal Length")
+plt.title("Scatter Plot")
+plt.show()
